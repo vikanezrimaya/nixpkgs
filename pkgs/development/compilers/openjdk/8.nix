@@ -77,6 +77,7 @@ let
     ] ++ lib.optional headless "--disable-headful";
 
     separateDebugInfo = true;
+    __structuredAttrs = true;
 
     NIX_CFLAGS_COMPILE = toString ([
       # glibc 2.24 deprecated readdir_r so we need this
